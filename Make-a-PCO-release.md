@@ -1,3 +1,5 @@
+# Make release files
+
 All edits should happen in src/ontology/pco-edit.owl. 
 
 When you are ready for a release, first make a test file. Browse to src/ontology and type "make test". This will generate a file src/ontology/pco.owl.
@@ -5,7 +7,6 @@ When you are ready for a release, first make a test file. Browse to src/ontology
 When you are satisfied that the test file is what you want, make the release by typing "make release" from within src/ontology. This will generate a new version of src/ontology/pco.owl plus a new version of pco.owl in the root directory (which will become live automatically, because that's where the PURL points). 
 
 To make a version of PCO that has all the imports merged requires manual editing:
-
 * Open src/ontology/pco.owl in Protege
 * Under the Refactor menu, select Merge ontologies...
 * From the menu, select everything except pco
@@ -14,4 +15,11 @@ To make a version of PCO that has all the imports merged requires manual editing
 * Delete (x out) all of the imported ontologies
 * Until RO is fixed, delete GO:0040011 and GO:0048018
 * Delete all the extra ontology annotations that got added with the merge (under Ontology Header on the Active Ontology tab) except the dc:source annotations
+* Change the ontology IRI to http://purl.obolibrary.org/obo/pco_merged_inferred.owl and change the corresponding version IRI
 * Save at src/ontology/pco_merged_inferred.owl, replacing the existing copy of that file
+
+Push all changes to the repo
+
+#Update PURLS
+
+
