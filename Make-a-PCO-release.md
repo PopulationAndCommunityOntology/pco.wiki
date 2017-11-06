@@ -20,6 +20,13 @@ To make a version of PCO that has all the imports merged requires manual editing
 
 Push all changes to the repo
 
-#Update PURLS
+# Make a release on Githun
+To do this, you need to created a tag.
+* Click on releases
+* Click Draft a new release
+* Name the tag and the release by the date as YYYY-MM-DD
+* 
+
+# Update PURLS
 
 
