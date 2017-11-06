@@ -22,11 +22,13 @@ Push all changes to the repo
 
 # Make a release on Githun
 To do this, you need to created a tag.
-* Click on releases
+* Click on Releases
 * Click Draft a new release
 * Name the tag and the release by the date as YYYY-MM-DD
-* 
+* Describe the changes that are included in the release
+* Click Publish Release
 
 # Update PURLS
-
+* The product PURL can remain as is
+* Create a new exact replacement for the release tag
 
