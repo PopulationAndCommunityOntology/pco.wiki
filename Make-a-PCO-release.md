@@ -29,6 +29,9 @@ To do this, you need to created a tag.
 * Click Publish Release
 
 # Update PURLS
+* Go to https://raw.githubusercontent.com/OBOFoundry/purl.obolibrary.org/master/config/pco.yml 
 * The product PURL can remain as is
 * Create a new exact replacement for the release tag
+* Save the changes to a branch and make a pull request
+* If all the tests pass and you have commit rights, you can merge the branch.
 
