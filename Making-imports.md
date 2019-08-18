@@ -1,4 +1,12 @@
 PCO uses the Robot functions [extract](http://robot.obolibrary.org/extract) to make OWL files that import selected terms other ontologies.
 
-Robot takes as input a text file such as /imports/envo_terms.txt. There are multiple extraction methods that can be used. The table below describes PCO imports and the extraction methods used to create them.
+Robot takes as input a text file such as /imports/envo_terms.txt. All import text files and extracted OWL files are stored in the [imports directory](https://github.com/PopulationAndCommunityOntology/pco/tree/master/imports). There are multiple extraction methods that can be used. The table below describes PCO imports and the extraction methods used to create them. Some ontologies are imported whole.
 
+|Source Ontology|extraction method|
+|IAO ontology metadata|full import|
+|RO|full import|
+|BFO|??|
+|ENVO||
+|GO||
+|NCBITaxon|
+|PATO||
