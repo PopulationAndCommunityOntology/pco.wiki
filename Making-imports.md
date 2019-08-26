@@ -11,10 +11,10 @@ There are multiple extraction methods that can be used. The table below describe
 |IAO ontology metadata|full import|||
 |RO|full import|||
 |BFO|BOT|/src/ontology/imports/bfo_terms.txt|/src/ontology/imports/bfo_import.owl|
-|ENVO||/src/ontology/imports/envo_terms.txt|/src/ontology/imports/envo_import.owl|
-|GO||/src/ontology/imports/go_terms.txt|/src/ontology/imports/go_import.owl|
-|NCBITaxon||/src/ontology/imports/ncbitaxon_terms.txt|/src/ontology/imports/ncbitaxon_import.owl|
-|PATO||||
+|ENVO|STAR|/src/ontology/imports/envo_terms.txt|/src/ontology/imports/envo_import.owl|
+|GO|BOT|/src/ontology/imports/go_terms.txt|/src/ontology/imports/go_import.owl|
+|NCBITaxon|xx|/src/ontology/imports/ncbitaxon_terms.txt|/src/ontology/imports/ncbitaxon_import.owl|
+|PATO|xx|/src/ontology/imports/pato_terms.txt|/src/ontology/imports/pato_import.owl|
 
 
 Below is an example robot command to create the GO import module:
