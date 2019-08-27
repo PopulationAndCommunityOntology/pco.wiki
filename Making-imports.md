@@ -16,11 +16,14 @@ There are multiple extraction methods that can be used. The table below describe
 |NCBITaxon|xx|/src/ontology/imports/ncbitaxon_terms.txt|/src/ontology/imports/ncbitaxon_import.owl|
 |PATO|xx|/src/ontology/imports/pato_terms.txt|/src/ontology/imports/pato_import.owl|
 
+Robot automatically gives the import files the IRIs for their source ontologies. These need to be changed to the pco import directory. For example, `http://purl.obolibrary.org/obo/go.owl` should be `http://purl.obolibrary.org/obo/pco/imports/go_import.owl`. This can be done using the `robot annotate` command with the `--ontology-iri` option.
+
 
 Below is an example robot command to create the GO import module:
 
 robot extract --method BOT \
-    --input files/bfo.owl \
-    --term-file bfo_terms.txt \
+    --input files/go.owl \
+    --term-file go_terms.txt \
     --annotate-with-source true \
-    --output bfo_import.owl
+    annotate --ontology-iri "http://purl.obolibrary.org/obo/pco/imports/go_import.owl" \
+    --output go_import.owl
