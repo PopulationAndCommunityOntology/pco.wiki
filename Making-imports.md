@@ -2,7 +2,9 @@ PCO uses the Robot functions [extract](http://robot.obolibrary.org/extract) to m
 
 Robot takes as input a text file listing the terms to be imported and the source ontology (stored locally at src/ontology/imports/files, but not committed to the github repo) and generates an OWL import file in that same directory. Note that to update the import, you must first download the latest copy of the source ontology file. The `--annotate-with-source true' option should be included.
 
-For releases, all import text files and extracted OWL files are stored in the [imports directory](https://github.com/PopulationAndCommunityOntology/pco/tree/master/imports) in the root directory. 
+During editing, import files are stored in /src/ontology/imports. In order to edit the ontology, you must import from this working directory, rather than from the release file PURLs (see below). If you import from a local file in Protege, that should work. 
+
+For releases, all import text files and extracted OWL files are stored in the [imports directory](https://github.com/PopulationAndCommunityOntology/pco/tree/master/imports) in the root directory. Using partial redirect, these can be referenced using PURLs such as `http://purl.obolibrary.org/obo/pco/imports/go_import.owl`.
 
 There are multiple extraction methods that can be used. The table below describes PCO imports and the extraction methods used to create them. Some ontologies are imported whole.
 
