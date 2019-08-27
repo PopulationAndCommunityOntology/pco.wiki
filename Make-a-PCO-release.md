@@ -2,6 +2,8 @@
 
 All edits should happen in src/ontology/pco-edit.owl. 
 
+**This is still based on OORT. Needs to be updated.**
+
 When you are ready for a release, first make a test file. Browse to src/ontology and type "make test". This will generate a file src/ontology/pco.owl.
 
 When you are satisfied that the test file is what you want, make the release by typing "make release" from within src/ontology. This will generate a new version of src/ontology/pco.owl plus a new version of pco.owl in the root directory (which will become live automatically, because that's where the PURL points). 
