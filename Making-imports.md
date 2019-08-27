@@ -13,7 +13,7 @@ There are multiple extraction methods that can be used. The table below describe
 |IAO ontology metadata|full import|||
 |RO|full import|||
 |BFO|BOT|/src/ontology/imports/bfo_terms.txt|/src/ontology/imports/bfo_import.owl|
-|ENVO|STAR|/src/ontology/imports/envo_terms.txt|/src/ontology/imports/envo_import.owl|
+|ENVO|MIREOT|/src/ontology/imports/envo_terms.txt|/src/ontology/imports/envo_import.owl|
 |GO|BOT|/src/ontology/imports/go_terms.txt|/src/ontology/imports/go_import.owl|
 |NCBITaxon|STAR|/src/ontology/imports/ncbitaxon_terms.txt|/src/ontology/imports/ncbitaxon_import.owl|
 |PATO|STAR|/src/ontology/imports/pato_terms.txt|/src/ontology/imports/pato_import.owl|
@@ -29,3 +29,16 @@ Below is an example robot command to create the GO import module:
      --annotate-with-source true \
      annotate --ontology-iri "http://purl.obolibrary.org/obo/pco/imports/go_import.owl" \
      --output go_import.owl
+
+Note that ENVO imports a lot of terms from PCO, so using an SMLE method to extract imports leads to import cycles. The current ENVO extract command (based on /src/ontology/imports/envo_terms.txt) is:
+
+robot extract --method MIREOT \
+    --input files/envo.owl \
+    --upper-term "http://purl.obolibrary.org/obo/BFO_0000040" \
+    --lower-term "http://purl.obolibrary.org/obo/ENVO_01000744" \
+    --lower-term "http://purl.obolibrary.org/obo/ENVO_01001369" \
+    --intermediates minimal \
+    --annotate-with-source true \
+    --copy-ontology-annotations true \
+    annotate --ontology-iri "http://purl.obolibrary.org/obo/pco/imports/envo_import.owl" \
+    --output envo_import.owl
