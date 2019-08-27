@@ -21,9 +21,9 @@ Robot automatically gives the import files the IRIs for their source ontologies.
 
 Below is an example robot command to create the GO import module:
 
-robot extract --method BOT \
-    --input files/go.owl \
-    --term-file go_terms.txt \
-    --annotate-with-source true \
-    annotate --ontology-iri "http://purl.obolibrary.org/obo/pco/imports/go_import.owl" \
-    --output go_import.owl
+  robot extract --method BOT \
+     --input files/go.owl \
+     --term-file go_terms.txt \
+     --annotate-with-source true \
+     annotate --ontology-iri "http://purl.obolibrary.org/obo/pco/imports/go_import.owl" \
+     --output go_import.owl
