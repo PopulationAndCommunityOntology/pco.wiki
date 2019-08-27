@@ -20,7 +20,7 @@ To make a version of PCO that has all the imports merged requires manual editing
 
 Push all changes to the repo
 
-# Make a release on Githun
+# Make a release on Github
 To do this, you need to created a tag.
 * Click on Releases
 * Click Draft a new release
