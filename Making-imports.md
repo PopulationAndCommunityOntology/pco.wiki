@@ -20,6 +20,7 @@ There are multiple extraction methods that can be used. The table below describe
 
 Robot automatically gives the import files the IRIs for their source ontologies. These need to be changed to the pco import directory. For example, the IRI for the GO imports file should be `http://purl.obolibrary.org/obo/pco/imports/go_import.owl`. This can be done using the `robot annotate` command with the `--ontology-iri` option.
 
+The robot command used with each term file should be appended to the file as a comment.
 
 Below is an example robot command to create the GO import module:
 
