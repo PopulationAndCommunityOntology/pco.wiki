@@ -1,12 +1,21 @@
 # Make release files
 All edits should happen in src/ontology/pco-edit.owl. 
 
-## Make a release with ROBOT
+## Make a release with ROBOT/ODK
+As of the Feb. 2020 release, this repo was updated to the latest version of ODK.
+
+Because the import files are customized, I modified the make file (/src/ontology/Makefile) to skip the regeneration of import files in /src/ontology/imports by setting IMP=false on line 242. 
+
+This means that .obo files must be created manually before a release by saving each .owl file in /src/ontology/imports as .obo.
+
+Also in the make file, change the references to 'ELK' that are not in comments to 'hermit'.
+
+Navigate to /src/ontology and run sh run.sh make prepare_release. This generates:
 
 
 
 ## Make a release with OORT.
-*This protocol is still longer used, but I hope to replace it with the next release.*
+*This protocol is not longer used, but I keep a copy for reference.*
 
 
 When you are ready for a release, first make a test file. Browse to src/ontology and type "make test". This will generate a file src/ontology/pco.owl.
