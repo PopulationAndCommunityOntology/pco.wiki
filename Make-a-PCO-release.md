@@ -1,16 +1,33 @@
-# Make release files
 All edits should happen in src/ontology/pco-edit.owl. 
+
+Import files are in /src/ontology/imports. Each text file has the Robot code that is used to generate the OWL file. OBO files are made at release (see below).
 
 ## Make a release with ROBOT/ODK
 As of the Feb. 2020 release, this repo was updated to the latest version of ODK.
 
+### Modify make file
 Because the import files are customized, I modified the make file (/src/ontology/Makefile) to skip the regeneration of import files in /src/ontology/imports by setting IMP=false on line 242. 
-
-This means that .obo files must be created manually before a release by saving each .owl file in /src/ontology/imports as .obo.
 
 Also in the make file, change the references to 'ELK' that are not in comments to 'hermit'.
 
-Navigate to /src/ontology and run sh run.sh make prepare_release. This generates:
+### Prep the import files for release
+
+The above step means that .obo files must be created manually before a release by saving each .owl file in /src/ontology/imports as .obo.
+
+Manually delete GO_0004872 and GO_0048018 from the ro_import.owl.
+
+### Create release files via make file
+Navigate to /src/ontology and type `sh run.sh make prepare_release`. This generates:
+
+- Copies of the import files in /imports, but it does not give them version IRIs. **Open each file in Protege and add the version IRI manually.** :( Perhaps there is a way to automate this.
+- pco-base.obo, pco-base.owl, pco-full.obo, pco-full.owl, pco.obo in both the root directory and in /src/ontology
+- reports/pco-edit.owl-obo-report.tsv - Some of the errors or warnings in this file do not seem to be true.
+
+It does **not** update pco.owl in the root directory or in /src/ontology. 
+
+### Manually edit release files
+
+- As mentioned above, open each file in /imports in Protege and add the version IRI manually
 
 
 
