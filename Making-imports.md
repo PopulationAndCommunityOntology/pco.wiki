@@ -10,7 +10,7 @@ There are multiple extraction methods that can be used. The table below describe
 
 | Source Ontology | extraction method | term file | import file |
 | -------- | --------- | --------- | --------- |
-|IAO ontology metadata|full import|||
+|OBO Metadata Ontology (OMO)|full import|||
 |RO|full import|||
 |BFO|BOT|/src/ontology/imports/bfo_terms.txt|/src/ontology/imports/bfo_import.owl|
 |ENVO|MIREOT|/src/ontology/imports/envo_terms.txt|/src/ontology/imports/envo_import.owl|
