@@ -17,8 +17,9 @@ There are multiple extraction methods that can be used. The table below describe
 |GO|BOT|/src/ontology/imports/go_terms.txt|/src/ontology/imports/go_import.owl|
 |NCBITaxon|STAR|/src/ontology/imports/ncbitaxon_terms.txt|/src/ontology/imports/ncbitaxon_import.owl|
 |PATO|BOT|/src/ontology/imports/pato_terms.txt|/src/ontology/imports/pato_import.owl|
+|STATO|MIREOT|/src/ontology/imports/stato_terms.txt|/src/ontology/imports/stato_import.owl|
 
-Robot automatically gives the import files the IRIs for their source ontologies. These need to be changed to the pco import directory. For example, the IRI for the GO imports file should be `http://purl.obolibrary.org/obo/pco/imports/go_import.owl`. This can be done using the `robot annotate` command with the `--ontology-iri` option.
+Robot by default gives the import files the IRIs for their source ontologies. These need to be changed to the pco import directory. For example, the IRI for the GO imports file should be `http://purl.obolibrary.org/obo/pco/imports/go_import.owl`. This can be done using the `robot annotate` command with the `--ontology-iri` option.
 
 The robot command used with each term file should be appended to the file as a comment.
 
