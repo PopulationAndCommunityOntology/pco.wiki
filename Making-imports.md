@@ -11,7 +11,8 @@ There are multiple extraction methods that can be used. The table below describe
 | Source Ontology | extraction method | term file | import file |
 | -------- | --------- | --------- | --------- |
 |OBO Metadata Ontology (OMO)|full import|||
-|RO|full import|||
+|RO core|full import|http://purl.obolibrary.org/obo/ro/core.owl||
+|RO|MIREOT|/src/ontology/imports/ro_terms.txt|/src/ontology/imports/ro_import.owl|
 |BFO|BOT|/src/ontology/imports/bfo_terms.txt|/src/ontology/imports/bfo_import.owl|
 |ENVO|MIREOT|/src/ontology/imports/envo_terms.txt|/src/ontology/imports/envo_import.owl|
 |GO|BOT|/src/ontology/imports/go_terms.txt|/src/ontology/imports/go_import.owl|
