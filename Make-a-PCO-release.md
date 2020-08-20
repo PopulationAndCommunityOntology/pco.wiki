@@ -10,6 +10,9 @@ Because the import files are customized, I modified the make file (/src/ontology
 
 Also in the make file, change the references to 'ELK' that are not in comments to 'hermit'.
 
+## Make a release branch
+Make a branch with the release date
+
 ### Prep the import files for release
 
 The above step means that .obo files must be created manually before a release by saving each .owl file in /src/ontology/imports as .obo.
