@@ -18,22 +18,16 @@ Make a branch with the release date
 The above step means that .obo files must be created manually before a release by saving each .owl file in /src/ontology/imports as .obo.
 
 ### Create release files via make file
-Navigate to /src/ontology and type `sh run.sh make prepare_release`. This generates:
+Make sure Docker is running. Navigate to /src/ontology and type `sh run.sh make prepare_release`. This generates:
 
 - Copies of the import files in /imports, but it does not give them version IRIs. **Open each file in Protege and add the version IRI manually.** :( Perhaps there is a way to automate this.
 - pco-base.obo, pco-base.owl, pco-full.obo, pco-full.owl, pco.obo in both the root directory and in /src/ontology
 - reports/pco-edit.owl-obo-report.tsv - Some of the errors or warnings in this file do not seem to be true.
 
-It does **not** update pco.owl in the root directory or in /src/ontology. 
-
 ### Manually edit release files
 
 - As mentioned above, open each file in /imports in Protege and add the version IRI manually
 
-### Make final release files
-- Open /pco-full.owl and save as /pco.owl. Save release OWL files as rdf/xml
-- be sure to update the IRIs
-- Open /pco-full.obo and update the IRIs and save. Then save as /pco.obo **This does not work. You get an error "multiple name tags not allowed". I don't know what that means, so skip this step for now.
 
 ### Commit and push all changes
 - as the title suggests...
