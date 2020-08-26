@@ -12,15 +12,15 @@ There are multiple extraction methods that can be used. The table below describe
 | -------- | --------- | --------- | --------- |
 |OBO Metadata Ontology (OMO)|full import|||
 |RO core|full import|http://purl.obolibrary.org/obo/ro/core.owl||
-|RO|MIREOT|/src/ontology/imports/ro_terms.txt|/src/ontology/imports/ro_import.owl|
 |BFO|BOT|/src/ontology/imports/bfo_terms.txt|/src/ontology/imports/bfo_import.owl|
+|ECOCORE|MIREOT|/src/ontology/imports/ecocore_terms.txt|/src/ontology/imports/ecocore_import.owl|
 |ENVO|MIREOT|/src/ontology/imports/envo_terms.txt|/src/ontology/imports/envo_import.owl|
 |GO|BOT|/src/ontology/imports/go_terms.txt|/src/ontology/imports/go_import.owl|
+|IAO|MIREOT|/src/ontology/imports/iao_terms.txt|/src/ontology/imports/iao_import.owl|
 |NCBITaxon|STAR|/src/ontology/imports/ncbitaxon_terms.txt|/src/ontology/imports/ncbitaxon_import.owl|
 |PATO|BOT|/src/ontology/imports/pato_terms.txt|/src/ontology/imports/pato_import.owl|
+|RO|MIREOT|/src/ontology/imports/ro_terms.txt|/src/ontology/imports/ro_import.owl|
 |STATO|MIREOT|/src/ontology/imports/stato_terms.txt|/src/ontology/imports/stato_import.owl|
-|IAO|MIREOT|/src/ontology/imports/iao_terms.txt|/src/ontology/imports/iao_import.owl|
-|ECOCORE|MIREOT|/src/ontology/imports/ecocore_terms.txt|/src/ontology/imports/ecocore_import.owl|
 |CARO|manual import|n/a|CARO terms were added to the ontology file manually. Soon these will be replaced by a proper import from COB|
 
 Robot by default gives the import files the IRIs for their source ontologies. These need to be changed to the pco import directory. For example, the IRI for the GO imports file should be `http://purl.obolibrary.org/obo/pco/imports/go_import.owl`. This can be done using the `robot annotate` command with the `--ontology-iri` option.
