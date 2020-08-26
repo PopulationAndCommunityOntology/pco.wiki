@@ -33,6 +33,7 @@ Make sure Docker is running. Navigate to /src/ontology and type `sh run.sh make 
 - as the title suggests...
 
 ### Make release on github
+- Merge the release branch.
 - At https://github.com/PopulationAndCommunityOntology/pco/tree/master, go to the releases tab and create a new tab. Both the branch name and the release name should be yyyy-mm-dd. Add a description. 
 - Publish the release. 
 
