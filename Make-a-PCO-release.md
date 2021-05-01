@@ -16,7 +16,8 @@ Make a branch with the release date.
 ### Create release files via make file
 Make sure Docker is running. Navigate to /src/ontology and type `sh run.sh make prepare_release`. This generates:
 
-- Copies of the import files in /imports, but it does not give them version IRIs. **Open each file in Protege and add the version IRI manually.** :( Perhaps there is a way to automate this.
+- Copies of the import files in /imports, but it does not give them version IRIs. **Open each file in Protege and add the version IRI manually.** 
+- **TODO:** Add code for generating imports to makefile.
 - pco-base.obo, pco-base.owl, pco-full.obo, pco-full.owl, pco.obo in both the root directory and in /src/ontology
 - reports/pco-edit.owl-obo-report.tsv - Some of the errors or warnings in this file do not seem to be true.
 
