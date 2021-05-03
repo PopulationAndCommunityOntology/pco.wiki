@@ -13,6 +13,9 @@ Also in the make file, change the references to 'ELK' that are not in comments t
 ## Make a release branch
 Make a branch with the release date.
 
+### Manually prep the import files for release
+- Skipping imports in the makefile means that .obo files must be created manually before a release by saving each .owl file in /src/ontology/imports as .obo. 
+
 ### Create release files via make file
 Make sure Docker is running. Navigate to /src/ontology and type `sh run.sh make prepare_release`. This generates:
 
@@ -21,10 +24,9 @@ Make sure Docker is running. Navigate to /src/ontology and type `sh run.sh make 
 - pco-base.obo, pco-base.owl, pco-full.obo, pco-full.owl, pco.obo in both the root directory and in /src/ontology
 - reports/pco-edit.owl-obo-report.tsv - Some of the errors or warnings in this file do not seem to be true.
 
-### Manually prep the import files for release
-- Skipping imports in the makefile means that .obo files must be created manually before a release by saving each .owl file in /src/ontology/imports as .obo. 
-
-- As mentioned above, open each file in /imports in Protege and add the version IRI manually
+### Add version IRIs to imports
+- The makefile does not add version IRIs to the import files. If they are important, follow the next step.
+- Open each file in /imports in Protege and add the version IRI manually. (skipped)
 
 ### Commit and push all changes
 - as the title suggests...
